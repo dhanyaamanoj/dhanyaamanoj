@@ -9,7 +9,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 GenAI Engineer with hands-on experience in building **LLM-powered applications, RAG systems, and autonomous agent frameworks** for enterprise-scale automation.
 
@@ -25,7 +25,7 @@ I focus on turning **LLM research into production-grade systems** used in real b
 
 ## 💼 Professional Experience
 
-### 🧠 Associate Software Engineer – AI  
+### Associate Software Engineer – AI  
 **Zentis AI (Techvantage.ai incubated startup)** | May 2025 – Present
 
 - Built multi-agent AI workflows using **CrewAI & LangGraph** for enterprise automation
@@ -37,7 +37,7 @@ I focus on turning **LLM research into production-grade systems** used in real b
 
 ---
 
-### 🤖 Associate Software Engineer – AI  
+### Associate Software Engineer – AI  
 **Techvantage.ai** | Nov 2024 – May 2025
 
 - Built AI recruitment automation system using **LLMs + MongoDB + APIs**
@@ -47,7 +47,7 @@ I focus on turning **LLM research into production-grade systems** used in real b
 
 ---
 
-### 🌍 GIS Analyst Intern  
+### GIS Analyst Intern  
 **Indian School of Business** | 2023 – 2024
 
 - Performed spatial data analysis using ArcGIS & Python
@@ -55,7 +55,7 @@ I focus on turning **LLM research into production-grade systems** used in real b
 
 ---
 
-### 📊 Data Science Intern  
+### Data Science Intern  
 **UL Technology Solutions** | 2024
 
 - Built geospatial ML models for branch optimization and flood risk analysis
@@ -94,7 +94,7 @@ I focus on turning **LLM research into production-grade systems** used in real b
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🔹 Customer Service Automation Agent
 - Multi-agent system automating policy update workflows
@@ -131,7 +131,7 @@ University of Kerala (2019–2022)
 
 ---
 
-## ⚡ Interests
+## Interests
 
 - Agentic AI Systems
 - Enterprise RAG Applications
